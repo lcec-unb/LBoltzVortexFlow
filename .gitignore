@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+
+# simulation output
+*_d[0-9][0-9]mes[0-9][0-9]-h[0-9][0-9]_min[0-9][0-9]/
+*.vtr
+*.npz

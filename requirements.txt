@@ -1,0 +1,14 @@
+# Nucleo da simulacao (LBM, inicializacao, Cahn-Hilliard, magnetismo)
+numpy==2.4.2
+numba==0.64.0
+tqdm==4.67.1
+
+# GPU (casos com "USE_GPU": true): kernels CUDA via numba-cuda; o extra [cu13]
+# baixa o toolkit (nvvm etc.) por pip, sem instalar o CUDA Toolkit do sistema
+numba-cuda[cu13]==0.30.4
+
+# Pos-processamento e visualizacao
+matplotlib==3.10.8
+vtk==9.6.1
+pyevtk==1.6.0
+pyvista==0.47.3

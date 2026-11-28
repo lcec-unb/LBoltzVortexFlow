@@ -1,0 +1,27 @@
+[
+  {
+    "id_caso": "exemplo_viscoso_m2",
+    "mode_m": 2,
+    "amplitude": 3.0,
+    "NY": 256,
+    "NX": 512,
+    "X_CENTER": 150.0,
+    "MAX_ITER": 20000,
+    "SNAPSHOT_STEPS": 20,
+    "TAU_IN": 0.8,
+    "TAU_OUT": 1.7,
+    "U_INLET": 0.0025,
+    "K_0": 33,
+    "M_MOBILITY": 0.001,
+    "SIGMA": 0.001,
+    "INTERFACE_WIDTH": 3.0,
+    "CH_SUBSTEPS": 30,
+    "METODO_MAGNETISMO": "POISSON",
+    "H0": 0.0,
+    "CHI_MAX": 1.5,
+    "SOR_OMEGA": 1.85,
+    "H_ANGLE": 0.0,
+    "VISC_LINEAR": false,
+    "USE_GPU": false
+  }
+]
